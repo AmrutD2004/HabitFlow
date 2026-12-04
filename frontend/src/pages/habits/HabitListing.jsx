@@ -113,7 +113,7 @@ const HabitListing = () => {
 
                     )}
                     {searched.map((items, idx) =>
-                        items.is_active ? (
+                        
                             <div key={items.habit_id} className={`w-full border  py-6 px-4 rounded-lg  mb-4 shadow-sm ${checkedHabits.includes(items.habit_id) ? 'bg-green-100 border-green-300' : 'bg-white border-neutral-300'}`}>
 
                                 <div className='flex items-center justify-between w-full'>
@@ -144,7 +144,7 @@ const HabitListing = () => {
 
                                 </div>
                             </div>
-                        ) : null
+                        
 
                     )}
 

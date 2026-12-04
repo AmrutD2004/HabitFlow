@@ -12,6 +12,7 @@ import VerifyEmail from './pages/userprofile/VerifyEmail'
 import Protected from './ProtectedRoute/Protected'
 import Landing from './pages/Landing/Landing'
 import AllNotification from './pages/AllNotification'
+import WeeklyInsights from './pages/analysis/WeeklyInsights'
 
 const App = () => {
   return (
@@ -29,6 +30,7 @@ const App = () => {
           <Route path='/dashboard' element={<Protected><Dashboard /></Protected>} />
           <Route path='/verifyEmail' element={<Protected><VerifyEmail /></Protected>} />
           <Route path='/allnotification' element={<Protected><AllNotification /></Protected>} />
+          <Route path='/weekly-insights' element={<Protected><WeeklyInsights /></Protected>} />
         </Routes>
       </div>
 

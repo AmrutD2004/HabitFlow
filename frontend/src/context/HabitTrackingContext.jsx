@@ -13,12 +13,14 @@ export const HabitTrackingProvider = (props) => {
     const [checkedMap, setCheckedMap] = useState({})
 
     const [firstDayOfActiveMonth, setFirstDayOfActiveMonth] = useState(today.startOf('month'))
-    const toggleCell = (habitID, isoDate) => {
+    const toggleCell = async (habitID, isoDate) => {
         const key = `${habitID}-${isoDate}`
 
         setCheckedMap(prev => ({
             ...prev, [key]: !prev[key]
         }))
+
+        await getUserHabitTrackingData()
     }
 
     const daysOfMonth = Interval.fromDateTimes(
