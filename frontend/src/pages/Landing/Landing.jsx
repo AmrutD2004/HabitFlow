@@ -194,7 +194,7 @@ const Landing = () => {
         </div>
         <hr className='text-neutral-300 mt-10' />
         {/* Fetured Section */}
-        <div className='flex flex-col items-center justify-center border-neutral-300 mt-24 py-24 w-full bg-[#272323] px-10 lg:px-0'>
+        <div className='flex flex-col items-center justify-center border-neutral-300 mt-24 py-24 w-full bg-[#272323] mx-10 lg:px-0 lg:mx-0'>
           <Featured />
         </div>
         <footer className='mt-10'>
