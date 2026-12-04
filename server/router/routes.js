@@ -4,6 +4,8 @@ import userAuth from '../middleware/userAuth.js'
 import { getUserData, updateUserData } from '../controller/userController.js'
 import { createHabit, deleteHabit, editHabit, getHabits } from '../controller/habitController.js'
 import { getHabitTracking, getHabitTrackingData, habitTracking } from '../controller/habitTrackingController.js'
+import { aiChatBot } from '../controller/AI/chatBotController.js'
+import { weeklyInsights } from '../controller/AI/weeklyInsights.js'
 
 const router = express.Router()
 
@@ -29,5 +31,8 @@ router.put('/editHabit', userAuth, editHabit)
 router.post('/habitTracking', userAuth, habitTracking)
 router.get('/getHabitTracking', userAuth, getHabitTracking)
 router.get('/getUserHabitTracking', userAuth, getHabitTrackingData)
+
+router.post('/ai-coach', userAuth, aiChatBot)
+router.post('/ai-insights', userAuth, weeklyInsights)
 
 export default router

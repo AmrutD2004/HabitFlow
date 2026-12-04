@@ -19,7 +19,7 @@ const LandingNavbar = () => {
             {isLoggedIn ? (
                 <button onClick={()=> navigate('/dashboard')} className='px-4 py-2 bg-[#ed1d25] text-white shadow-md cursor-pointer hover:scale-102 transition-all duration-300 '>Dashboard</button>
             ) : (
-                <div className='flex items-center justify-center gap-3 font-medium'>
+                <div className='flex items-center justify-center gap-3 font-medium me-5'>
                 <button onClick={()=> navigate('/login')} className='hover:text-white hover:bg-[#ed1d25] transition-colors duration-300 cursor-pointer px-4 py-2'>Log In</button>
                 <button onClick={()=> navigate('/signup')} className='px-4 py-2 bg-[#ed1d25] text-white shadow-md cursor-pointer hover:scale-102 transition-all duration-300 '>Get Started</button>
             </div>

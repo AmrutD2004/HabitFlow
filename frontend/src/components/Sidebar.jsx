@@ -24,6 +24,7 @@ const Sidebar = () => {
     { title: 'Analysis', icon: <ChartNoAxesCombined size={16} />, path: '/analysis' },
     // { title: 'Achievements', icon: <Trophy size={16} />, path: '/achievements' },
     { title: 'Profile', icon: <User size={18} />, path: '/profile' },
+    {title : "Weekly Insights", icon : <Sparkles size={18}/>, path : '/weekly-insights'}
   ]
 
   useEffect(() => {
